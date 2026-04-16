@@ -1,0 +1,16 @@
+{
+  "run_id": "exp02_B_lock_net_expl",
+  "final_label": "disordered",
+  "filling_fraction": 0.58746337890625,
+  "interface_area": 6866.0,
+  "components_solid": 1,
+  "components_void": 3,
+  "euler_proxy": -34929,
+  "length_scale": 32.0,
+  "isotropy_score": 0.718128306761573,
+  "periodicity_score": 0.06513914880222928,
+  "disorder_score": 0.41475479601881726,
+  "angular_robustness_proxy": 0.718128306761573,
+  "periodicity_proxy": 0.06513914880222928,
+  "optical_score": 0.019297748057497302
+}

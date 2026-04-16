@@ -1,0 +1,16 @@
+{
+  "run_id": "exp02_C_net_expl_lock",
+  "final_label": "disordered",
+  "filling_fraction": 0.5025634765625,
+  "interface_area": 13845.0,
+  "components_solid": 1,
+  "components_void": 2,
+  "euler_proxy": -25803,
+  "length_scale": 7.341303483857977,
+  "isotropy_score": 0.38217105118877637,
+  "periodicity_score": 0.0391814498369104,
+  "disorder_score": 0.4779633373979942,
+  "angular_robustness_proxy": 0.38217105118877637,
+  "periodicity_proxy": 0.0391814498369104,
+  "optical_score": 0.00744862239690367
+}

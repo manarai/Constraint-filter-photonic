@@ -1,0 +1,12 @@
+numpy
+scipy
+matplotlib
+pyyaml
+scikit-image
+jupyter
+pytest
+
+[dev]
+pytest
+black
+flake8

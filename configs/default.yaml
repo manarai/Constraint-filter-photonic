@@ -1,0 +1,26 @@
+grid:
+  nx: 64
+  ny: 64
+  nz: 64
+  dx: 1.0
+
+time:
+  dt: 0.01
+  steps: 5000
+  save_every: 250
+
+model:
+  bulk_alpha: 1.0
+  interface_kappa: 1.0
+  wavelength_q0: 1.0
+
+constraints:
+  schedule: static_control
+
+initialization:
+  mode: random
+  noise_amplitude: 0.05
+  seed: 1
+
+output:
+  outdir: outputs/default_run

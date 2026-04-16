@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: cfp
+Version: 0.1.0
+Summary: Constraint Filter Photonics: Simulating developmental constraint filtering for biological photonic crystal morphology.
+Author: Manus AI
+Requires-Python: >=3.9
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: matplotlib
+Requires-Dist: pyyaml
+Requires-Dist: scikit-image
+Requires-Dist: jupyter
+Requires-Dist: pytest
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: black; extra == "dev"
+Requires-Dist: flake8; extra == "dev"

@@ -1,0 +1,23 @@
+name: staged_network_lock
+
+stages:
+  - name: exploration
+    t_start: 0
+    t_end: 1500
+    curvature_bias: 0.1
+    confinement: 0.0
+    arrest: 0.0
+
+  - name: network_bias
+    t_start: 1500
+    t_end: 3500
+    curvature_bias: 0.8
+    confinement: 0.2
+    arrest: 0.0
+
+  - name: lock_in
+    t_start: 3500
+    t_end: 5000
+    curvature_bias: 0.8
+    confinement: 0.2
+    arrest: 1.0

@@ -1,0 +1,16 @@
+{
+  "run_id": "exp01_staged",
+  "final_label": "lamellar",
+  "filling_fraction": 0.624603271484375,
+  "interface_area": 4316.0,
+  "components_solid": 1,
+  "components_void": 3,
+  "euler_proxy": -38686,
+  "length_scale": 32.0,
+  "isotropy_score": 0.6839576840917135,
+  "periodicity_score": 0.18239130566764727,
+  "disorder_score": 0.24031228331754687,
+  "angular_robustness_proxy": 0.6839576840917135,
+  "periodicity_proxy": 0.18239130566764727,
+  "optical_score": 0.04682996669667937
+}

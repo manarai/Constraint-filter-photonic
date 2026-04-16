@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cfp"
+version = "0.1.0"
+description = "Constraint Filter Photonics: Simulating developmental constraint filtering for biological photonic crystal morphology."
+authors = [
+    {name = "Manus AI"}
+]
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "pyyaml",
+    "scikit-image",
+    "jupyter",
+    "pytest"
+]
+requires-python = ">=3.9"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "flake8"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

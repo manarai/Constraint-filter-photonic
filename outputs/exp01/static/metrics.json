@@ -1,0 +1,16 @@
+{
+  "run_id": "exp01_static",
+  "final_label": "disordered",
+  "filling_fraction": 0.499725341796875,
+  "interface_area": 13176.0,
+  "components_solid": 2,
+  "components_void": 1,
+  "euler_proxy": -25950,
+  "length_scale": 7.761140001162654,
+  "isotropy_score": 0.46775268242441714,
+  "periodicity_score": 0.029083366037499708,
+  "disorder_score": 0.5081836226724348,
+  "angular_robustness_proxy": 0.46775268242441714,
+  "periodicity_proxy": 0.029083366037499708,
+  "optical_score": 0.006798174837548409
+}
